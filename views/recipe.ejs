@@ -1,0 +1,43 @@
+<%- include('partials/header') %>
+
+<main class="container">
+  <div class="recipe-detail">
+    <div class="recipe-header">
+      <h2><%= recipe.name %></h2>
+      <span class="category-badge"><%= recipe.category %></span>
+    </div>
+
+    <div class="recipe-info">
+      <div class="info-item">
+        <strong>⏱️ Prep Time:</strong> <%= recipe.prepTime %>
+      </div>
+      <div class="info-item">
+        <strong>👥 Servings:</strong> <%= recipe.servings %>
+      </div>
+    </div>
+
+    <section class="ingredients-section">
+      <h3>Ingredients</h3>
+      <ul class="ingredients-list">
+        <% recipe.ingredients.forEach(ingredient => { %>
+          <li><%= ingredient %></li>
+        <% }); %>
+      </ul>
+    </section>
+
+    <section class="instructions-section">
+      <h3>Instructions</h3>
+      <ol class="instructions-list">
+        <% recipe.instructions.forEach(instruction => { %>
+          <li><%= instruction %></li>
+        <% }); %>
+      </ol>
+    </section>
+
+    <div class="actions">
+      <a href="/" class="back-button">← Back to All Recipes</a>
+    </div>
+  </div>
+</main>
+
+<%- include('partials/footer') %>

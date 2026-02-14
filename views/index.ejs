@@ -1,0 +1,61 @@
+<%- include('partials/header') %>
+
+<main class="container">
+  <!-- Search Section -->
+  <section class="search-section">
+    <h2>Search Recipes</h2>
+    <form action="/search" method="GET" class="search-form">
+      <input 
+        type="text" 
+        name="q" 
+        placeholder="Search by name, category, or ingredient..." 
+        value="<%= searchQuery %>"
+        class="search-input"
+      >
+      <button type="submit" class="search-button">Search</button>
+    </form>
+    <% if (searchQuery) { %>
+      <p class="search-results">Found <%= recipes.length %> recipe(s) for "<%= searchQuery %>"</p>
+    <% } %>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories-section">
+    <h3>Categories</h3>
+    <div class="categories">
+      <% categories.forEach(category => { %>
+        <a href="/search?q=<%= category %>" class="category-tag"><%= category %></a>
+      <% }); %>
+    </div>
+  </section>
+
+  <!-- Recipes Grid -->
+  <section class="recipes-section">
+    <h2><%= searchQuery ? 'Search Results' : 'All Recipes' %></h2>
+    <% if (recipes.length === 0) { %>
+      <p class="no-results">No recipes found. Try a different search term.</p>
+    <% } else { %>
+      <div class="recipes-grid">
+        <% recipes.forEach(recipe => { %>
+          <div class="recipe-card">
+            <h3><%= recipe.name %></h3>
+            <div class="recipe-meta">
+              <span class="category"><%= recipe.category %></span>
+              <span class="time">⏱️ <%= recipe.prepTime %></span>
+              <span class="servings">👥 <%= recipe.servings %> servings</span>
+            </div>
+            <p class="ingredients-preview">
+              <%= recipe.ingredients.slice(0, 3).join(', ') %>
+              <% if (recipe.ingredients.length > 3) { %>
+                ...
+              <% } %>
+            </p>
+            <a href="/recipe/<%= recipe.id %>" class="view-recipe-btn">View Recipe</a>
+          </div>
+        <% }); %>
+      </div>
+    <% } %>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

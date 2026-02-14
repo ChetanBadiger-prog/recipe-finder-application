@@ -1,0 +1,222 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Spaghetti Carbonara",
+      "category": "Italian",
+      "prepTime": "20 minutes",
+      "servings": 4,
+      "ingredients": [
+        "400g spaghetti",
+        "200g pancetta or bacon",
+        "4 large eggs",
+        "100g Parmesan cheese",
+        "Black pepper",
+        "Salt"
+      ],
+      "instructions": [
+        "Cook spaghetti according to package directions.",
+        "Fry pancetta until crispy.",
+        "Beat eggs and mix with grated Parmesan.",
+        "Drain pasta and mix with pancetta.",
+        "Remove from heat and stir in egg mixture quickly.",
+        "Season with black pepper and serve immediately."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Chicken Tikka Masala",
+      "category": "Indian",
+      "prepTime": "45 minutes",
+      "servings": 6,
+      "ingredients": [
+        "800g chicken breast",
+        "400ml coconut cream",
+        "400g canned tomatoes",
+        "2 onions",
+        "4 cloves garlic",
+        "Ginger",
+        "Garam masala",
+        "Turmeric",
+        "Cumin",
+        "Coriander"
+      ],
+      "instructions": [
+        "Marinate chicken in yogurt and spices for 30 minutes.",
+        "Sauté onions, garlic, and ginger until soft.",
+        "Add spices and cook for 2 minutes.",
+        "Add tomatoes and simmer for 10 minutes.",
+        "Add chicken and cook until done.",
+        "Stir in coconut cream and simmer for 5 minutes.",
+        "Serve with rice or naan bread."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Caesar Salad",
+      "category": "Salad",
+      "prepTime": "15 minutes",
+      "servings": 4,
+      "ingredients": [
+        "2 romaine lettuce heads",
+        "100g Parmesan cheese",
+        "Croutons",
+        "2 cloves garlic",
+        "Lemon juice",
+        "Olive oil",
+        "Worcestershire sauce",
+        "Anchovy fillets",
+        "Egg yolk"
+      ],
+      "instructions": [
+        "Wash and chop romaine lettuce.",
+        "Make dressing by mixing garlic, lemon juice, egg yolk, and anchovy.",
+        "Whisk in olive oil slowly.",
+        "Add Worcestershire sauce to taste.",
+        "Toss lettuce with dressing.",
+        "Top with Parmesan and croutons.",
+        "Serve immediately."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Chocolate Chip Cookies",
+      "category": "Dessert",
+      "prepTime": "30 minutes",
+      "servings": 24,
+      "ingredients": [
+        "225g butter",
+        "200g brown sugar",
+        "100g white sugar",
+        "2 eggs",
+        "2 tsp vanilla extract",
+        "280g flour",
+        "1 tsp baking soda",
+        "1 tsp salt",
+        "340g chocolate chips"
+      ],
+      "instructions": [
+        "Preheat oven to 190°C (375°F).",
+        "Cream butter and sugars together.",
+        "Beat in eggs and vanilla.",
+        "Mix flour, baking soda, and salt in separate bowl.",
+        "Gradually blend dry ingredients into butter mixture.",
+        "Stir in chocolate chips.",
+        "Drop spoonfuls onto baking sheet.",
+        "Bake for 9-11 minutes until golden brown."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Vegetable Stir Fry",
+      "category": "Asian",
+      "prepTime": "25 minutes",
+      "servings": 4,
+      "ingredients": [
+        "2 bell peppers",
+        "200g broccoli",
+        "1 carrot",
+        "200g snap peas",
+        "3 cloves garlic",
+        "Ginger",
+        "Soy sauce",
+        "Sesame oil",
+        "Vegetable oil",
+        "Cornstarch"
+      ],
+      "instructions": [
+        "Cut all vegetables into bite-sized pieces.",
+        "Heat oil in a wok or large pan.",
+        "Stir-fry vegetables starting with harder ones.",
+        "Add garlic and ginger.",
+        "Mix soy sauce with cornstarch and water.",
+        "Add sauce to vegetables and stir until thickened.",
+        "Drizzle with sesame oil and serve with rice."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Beef Tacos",
+      "category": "Mexican",
+      "prepTime": "30 minutes",
+      "servings": 6,
+      "ingredients": [
+        "500g ground beef",
+        "Taco shells",
+        "Lettuce",
+        "Tomatoes",
+        "Cheese",
+        "Sour cream",
+        "Taco seasoning",
+        "Onion",
+        "Salsa"
+      ],
+      "instructions": [
+        "Brown ground beef in a pan.",
+        "Add taco seasoning and water.",
+        "Simmer until thickened.",
+        "Warm taco shells in oven.",
+        "Chop lettuce, tomatoes, and onion.",
+        "Fill shells with beef.",
+        "Top with vegetables, cheese, and sour cream.",
+        "Serve with salsa."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Greek Salad",
+      "category": "Salad",
+      "prepTime": "15 minutes",
+      "servings": 4,
+      "ingredients": [
+        "4 tomatoes",
+        "1 cucumber",
+        "1 red onion",
+        "200g feta cheese",
+        "Kalamata olives",
+        "Olive oil",
+        "Red wine vinegar",
+        "Oregano",
+        "Salt",
+        "Pepper"
+      ],
+      "instructions": [
+        "Chop tomatoes and cucumber into chunks.",
+        "Slice red onion thinly.",
+        "Combine vegetables in a bowl.",
+        "Add olives and crumbled feta.",
+        "Whisk olive oil, vinegar, and oregano.",
+        "Pour dressing over salad.",
+        "Season with salt and pepper.",
+        "Toss gently and serve."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Pancakes",
+      "category": "Breakfast",
+      "prepTime": "20 minutes",
+      "servings": 4,
+      "ingredients": [
+        "200g flour",
+        "2 tbsp sugar",
+        "2 tsp baking powder",
+        "1/2 tsp salt",
+        "300ml milk",
+        "1 egg",
+        "2 tbsp melted butter",
+        "Butter for cooking"
+      ],
+      "instructions": [
+        "Mix flour, sugar, baking powder, and salt.",
+        "Whisk milk, egg, and melted butter together.",
+        "Pour wet ingredients into dry ingredients.",
+        "Stir until just combined (lumps are okay).",
+        "Heat a griddle or pan over medium heat.",
+        "Pour batter to form pancakes.",
+        "Cook until bubbles form, then flip.",
+        "Serve with syrup and butter."
+      ]
+    }
+  ]
+}
